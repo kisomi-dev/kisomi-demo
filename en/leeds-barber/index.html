@@ -517,11 +517,13 @@
       </div>
       <div class="contact">
         <div class="k">Phone</div>
-        <a class="v" href="tel:+441130000000">0113 000 0000</a>
+        <div class="v">0113 000 0000<br><span style="font-size:12px;color:var(--muted);font-weight:500">placeholder - your number goes here</span></div>
       </div>
       <div class="contact">
-        <div class="k">WhatsApp</div>
-        <a class="v" href="https://wa.me/447700900123" target="_blank" rel="noopener">Message us</a>
+        <div class="k">Bookings</div>
+        <div class="v" style="font-size:15px">Requests land on the shop's phone<br>
+          <a href="https://t.me/kisomi_dev_work" target="_blank" rel="noopener" style="color:var(--gold);font-size:13px">Demo: ask the developer</a>
+        </div>
       </div>
       <div class="contact">
         <div class="k">Opening hours</div>
@@ -628,14 +630,14 @@
       form.reset();
       dateInput.value = iso(new Date());
     } catch (err) {
-      showMsg('Message us on WhatsApp instead - we reply within 5 minutes.', 'ok');
+      showMsg('This is a demo page. On the live site this request goes straight to the shop\'s phone.', 'ok');
       var wa = document.createElement('a');
-      wa.href = 'https://wa.me/447700900123';
+      wa.href = 'https://t.me/kisomi_dev_work';
       wa.target = '_blank';
       wa.rel = 'noopener';
       wa.className = 'btn btn-gold btn-block';
       wa.style.marginTop = '10px';
-      wa.textContent = 'Message on WhatsApp';
+      wa.textContent = 'Want this for your shop? Message me';
       msg.appendChild(document.createElement('br'));
       msg.appendChild(wa);
     } finally {
